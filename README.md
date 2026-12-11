@@ -5,10 +5,11 @@ coordinates through conservative 2PN order. The public interface is
 `acceleration_2PN()`. The model applies to nonspinning point masses in the
 weak-field, slow-motion regime.
 
-The closed terms follow *2PN point-mass N-body equations of motion in harmonic
-gauge: A computable formulation* (Paper I). The analytic kernels follow
-*Fully Analytic 2PN Metric and Equations of Motion for Point-Mass N-Body
-Systems in Harmonic Coordinates* (Paper II).
+The closed terms follow
+[*2PN point-mass N-body equations of motion in harmonic gauge: A computable formulation*](https://doi.org/10.1103/y8nj-tmz3)
+(Paper I). The analytic kernels follow
+[*Fully Analytic 2PN Metric and Equations of Motion for Point-Mass N-Body Systems in Harmonic Coordinates*](https://doi.org/10.48550/arXiv.2612.16234)
+(Paper II).
 
 ## Build
 
